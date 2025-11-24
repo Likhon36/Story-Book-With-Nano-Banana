@@ -1,0 +1,5 @@
+{
+  "name": "NanaTales",
+  "description": "An automated storybook creator that analyzes stories into scenes and generates illustrations using the Nano Banana (Gemini 2.5 Flash Image) model. Includes AI-powered image editing capabilities.",
+  "requestFramePermissions": []
+}
